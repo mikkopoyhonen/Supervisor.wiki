@@ -55,6 +55,8 @@ echo_supervisord_conf
 
 **Example configuration**
 
+In our example configuration supervisor monitors docker container _Noise-container_ status and restarts it when terminated. Also stdouts and stderrors are logged in specified logfile.
+
 ```
 [supervisord]
 nodaemon=true

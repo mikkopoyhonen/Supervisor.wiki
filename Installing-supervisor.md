@@ -84,3 +84,5 @@ command=/bin/bash -c "source /etc/apache2/envvars && exec /usr/sbin/apache2 -DFO
  ```
 sudo ./supervisord
  ```
+
+Now you can use web interface through your browser in address _localhost:9001_

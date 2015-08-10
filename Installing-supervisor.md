@@ -1,0 +1,15 @@
+## Installing supervisor with setuptools
+
+* Step 1. make sure you have setuptools installed
+
+* Step 2. execute easy_install supervisor
+
+## You can also install supervisor with pyhton
+
+* Step 1. Make sure you have python installed
+
+* Step 2. Download [latest version of supervisor](https://pypi.python.org/pypi/supervisor)
+
+* Step 3. Unpack the supervisor package
+
+# Step 4. Navigate to unpacked folder and execute python setup.py install

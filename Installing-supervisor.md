@@ -2,7 +2,11 @@
 
 * Step 1. make sure you have setuptools installed
 
-* Step 2. execute easy_install supervisor
+* Step 2. execute 
+
+```
+easy_install supervisor
+```
 
 ## You can also install supervisor with pyhton
 

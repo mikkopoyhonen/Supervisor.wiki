@@ -75,3 +75,12 @@ command=/bin/bash -c "source /etc/apache2/envvars && exec /usr/sbin/apache2 -DFO
 
 ```
 
+## Running supervisor
+ 
+ * Step 1. Navigate to _/usr/local/bin_
+
+ * Step 2. Execute command:
+
+ ```
+sudo ./supervisord
+ ```

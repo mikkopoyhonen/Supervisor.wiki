@@ -2,7 +2,7 @@
 
 * Step 1. make sure you have setuptools installed
 
-* Step 2. execute 
+* Step 2. execute:
 
 ```
 easy_install supervisor
@@ -16,7 +16,7 @@ easy_install supervisor
 
 * Step 3. Unpack the supervisor package
 
-* Step 4. Navigate to unpacked folder and execute 
+* Step 4. Navigate to unpacked folder and execute: 
 
 ```
 python setup.py install

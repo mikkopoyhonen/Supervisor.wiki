@@ -21,3 +21,16 @@ easy_install supervisor
 ```
 python setup.py install
 ```
+
+## Configuring supervisor
+
+Supervisor primary configuration file is located in:
+
+```
+/etc/supervisor/
+```
+User specified configuration files are located in(this is where you save your configuration files):
+
+```
+/etc/supervisor/conf.d
+```

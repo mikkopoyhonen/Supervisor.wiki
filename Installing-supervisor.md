@@ -37,6 +37,11 @@ User specified configuration files are located in(this is where you save your co
 
 * Step 1. Write your configuration file and save it to _/etc/supervisor/conf.d_
 
+
+
+
+
+
 **TIP:** You can view available options by entering command:
 
 ```

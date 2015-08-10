@@ -49,3 +49,27 @@ User specified configuration files are located in(this is where you save your co
 echo_supervisord_conf
 ```
 
+
+***
+
+
+**Example configuration**
+
+```
+[supervisord]
+nodaemon=true
+
+
+[program:Noise-container]
+command=sudo docker run -i -a=STDERR -a=STDIN -p 5300:5300 mikkopoyhonen/hessuprkl
+autostart=true
+autorestart=true
+stdout_logfile=/home/mike/testi.log
+redirect_stderr=true
+numprocs=1
+
+[program:apache2]
+command=/bin/bash -c "source /etc/apache2/envvars && exec /usr/sbin/apache2 -DFOREGROUND"
+
+```
+

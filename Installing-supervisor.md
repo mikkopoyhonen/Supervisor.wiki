@@ -24,6 +24,8 @@ python setup.py install
 
 ## Configuring supervisor
 
+* Step 1. Write your configuration file and save it to _/etc/supervisor/conf.d_
+
 Supervisor primary configuration file is located in:
 
 ```
@@ -35,7 +37,6 @@ User specified configuration files are located in(this is where you save your co
 /etc/supervisor/conf.d
 ```
 
-* Step 1. Write your configuration file and save it to _/etc/supervisor/conf.d_
 
 
 

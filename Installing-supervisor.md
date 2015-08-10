@@ -12,4 +12,4 @@
 
 * Step 3. Unpack the supervisor package
 
-# Step 4. Navigate to unpacked folder and execute python setup.py install
+* Step 4. Navigate to unpacked folder and execute python setup.py install

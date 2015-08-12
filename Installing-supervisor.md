@@ -43,10 +43,10 @@ User specified configuration files are located in(this is where you save your co
 
 
 
-**TIP:** You can view available options by entering command:
+**Note:** There is some versions that don't have configuration file in it by default. Those versions search for configuration file as default from /etc/ with name supervisord.conf To create configuration file with base setup done enter command:
 
 ```
-echo_supervisord_conf
+echo_supervisord_conf > /etc/supervisord.conf
 ```
 
 

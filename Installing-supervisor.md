@@ -87,3 +87,5 @@ sudo ./supervisord
 
 Now you can use web interface through your browser in address _localhost:9001_
 
+To change port assigned to Supervisor webui, change port setting in configuration file _supervisord.conf_ located at _/etc/supervisor/_
+
